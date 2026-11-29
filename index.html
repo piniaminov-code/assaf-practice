@@ -1,0 +1,6 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>תרגול לאסף</title><link rel="stylesheet" href="main.css"></head><body><div id="root"></div><script>
+var R={"j": ["j1.txt", "j2.txt"], "p1": ["p11.txt", "p12.txt"], "p2": ["p21.txt", "p22.txt"], "p3": ["p31.txt", "p32.txt"]};
+function get(k){return Promise.all(R[k].map(function(f){return fetch(f).then(function(r){return r.text()})})).then(function(a){return a.join('')})}
+window.getPdf=function(k,name){get(k).then(function(b){var s=atob(b),u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);var url=URL.createObjectURL(new Blob([u],{type:'application/pdf'}));var a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url)},4000)})};
+get('j').then(function(c){var s=document.createElement('script');s.textContent=c;document.body.appendChild(s)});
+</script></body></html>
