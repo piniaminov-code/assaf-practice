@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>חדר הטקטיקה ⚽ תרגול לאסף</title>
+<style>
+:root{--pitch:#0e7a44;--pitch-dark:#0a5c33;--deep:#073d22;--chalk:#f8faf9;--gold:#ffd43b;--navy:#0a2540;--amber:#f59f00;--red:#e03131;--blue:#1971c2}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Segoe UI",Arial,sans-serif;background:radial-gradient(1200px 500px at 50% -120px,rgba(255,255,255,.12),transparent 60%),repeating-linear-gradient(0deg,var(--pitch) 0 64px,var(--pitch-dark) 64px 128px);background-attachment:fixed;color:var(--navy);line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 80px}
+.hero{text-align:center;color:var(--chalk);padding:26px 10px 10px}
+.hero h1{margin:0 0 6px;font-size:30px}
+.coach-badge svg{filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+.coach-line{font-style:italic;background:rgba(10,37,64,.6);border-radius:12px;display:inline-block;padding:6px 14px}
+.hero p{margin:4px 0;opacity:.95}
+.back{display:inline-block;margin-top:12px;background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none;border-radius:999px;padding:9px 18px;border:2px solid var(--navy)}
+h2{color:var(--chalk);font-size:23px;margin:34px 0 4px}
+h2::before{content:"⚽ "}
+.sub{color:var(--chalk);opacity:.85;margin:0 0 14px;font-size:15px}
+.board{background:var(--deep);border:2px dashed rgba(248,250,249,.5);border-radius:18px;padding:16px;display:grid;gap:12px}
+@media(min-width:640px){.board{grid-template-columns:1fr 1fr}}
+.card{background:var(--chalk);border-radius:14px;padding:14px 16px;border-top:6px solid var(--gold)}
+.card h3{margin:0 0 6px;font-size:19px}
+.card .hook{background:#eaf6ef;border-radius:10px;padding:8px 10px;margin:8px 0;font-size:14.5px}
+.card .hook b{color:var(--pitch-dark)}
+.card p{margin:6px 0;font-size:15px}
+.tag{display:inline-block;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700;color:#fff;margin-top:6px}
+.tag.research{background:#2f9e44}.tag.partial{background:var(--amber)}.tag.practice{background:var(--blue)}.tag.verify{background:var(--red)}
+.truth{background:var(--chalk);border-radius:18px;padding:16px 18px}
+.truth h3{margin:12px 0 4px;font-size:17px}
+.truth ul{margin:6px 0;padding-inline-start:20px;font-size:15px}
+.ok{color:#2f9e44;font-weight:700}.mid{color:var(--amber);font-weight:700}.com{color:var(--blue);font-weight:700}.chk{color:var(--red);font-weight:700}.myth{color:#868e96;font-weight:700}
+.check{background:var(--chalk);border-radius:18px;padding:16px 18px}
+.check li{margin:6px 0;font-size:15px}
+.videos{display:grid;gap:14px}
+@media(min-width:640px){.videos{grid-template-columns:1fr 1fr 1fr}}
+.vid{background:var(--deep);border:2px dashed rgba(248,250,249,.5);border-radius:14px;padding:12px;color:var(--chalk)}
+.vid h3{margin:0 0 6px;font-size:17px;color:var(--gold)}
+.vid p{font-size:14px;margin:6px 0}
+.vid video{width:100%;border-radius:10px;background:#000}
+.parents,.sources{background:var(--chalk);border-radius:18px;padding:16px 18px;font-size:15px}
+.sources a{color:var(--blue);word-break:break-all}
+.sources li{margin:8px 0}
+.note{font-size:13px;color:#495057;margin-top:10px}
+.footer{text-align:center;color:var(--chalk);opacity:.8;font-size:13px;margin-top:34px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+  <div class="coach-badge"><svg width="72" height="72" viewBox="0 0 44 44" fill="none" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#0e7a44" stroke="#ffd43b" stroke-width="2"/><circle cx="22" cy="17" r="7" fill="#f3d9b8"/><path d="M14 15c1-5 5-7 8-7s7 2 8 7l-3 1c-1-3-3-4-5-4s-4 1-5 4z" fill="#0a2540"/><path d="M10 36c2-6 6-9 12-9s10 3 12 9v2H10z" fill="#0a2540"/><path d="M10 36c2-6 6-9 12-9s10 3 12 9" stroke="#ffd43b" stroke-width="1.4" fill="none"/><circle cx="30" cy="26" r="3" fill="#ffd43b"/><path d="M29 26h2M30 25v2" stroke="#0a2540" stroke-width="1"/></svg></div>
+  <h1>חדר הטקטיקה של אסף</h1>
+  <p class="coach-line">"אסף, כאן המאמן. כאן לומדים את המהלכים החכמים למבחן. מוכן? יוצאים למגרש!"</p>
+  <p>כל המהלכים החכמים למבחן המחוננים — מהמאמן, בשביל שחקן שמכיר כדורגל.</p>
+  <p>ברצלונה, ארגנטינה או הפועל — עקרונות הניצחון זהים: תוכנית משחק, קור רוח ואימון נכון.</p>
+  <a class="back" href="index.html">🏟️ חזרה לאימונים</a>
+</div>
+
+<h2>המהלכים של המאמן</h2>
+<p class="sub">שישה מהלכים. לכל אחד שם, דוגמה מהכדורגל, ואיך עושים אותו במבחן עצמו — בלי כדורגל.</p>
+<div class="board">
+
+  <div class="card">
+    <h3>1. פסילה קודם כל</h3>
+    <div class="hook">⚽ <b>בכדורגל:</b> המאמן לא מחפש מיד מי הכי טוב להרכב. קודם הוא מוציא מהסגל את מי שבטוח לא משחק — פצוע, מושעה, לא בכושר.</div>
+    <p><b>במבחן:</b> בשאלה מהסוג שמופיע במבחני ההדגמה יש, למשל, ארבע תשובות. קוראים את השאלה, מסתכלים על <u>כולן</u>, וקודם פוסלים את מה שבטוח לא נכון. ככל שפוסלים יותר, הבחירה מבין מה שנשאר קלה יותר.</p>
+    <span class="tag practice">שיטת הכנה מקובלת</span>
+  </div>
+
+  <div class="card">
+    <h3>2. קוראים עד הסוף</h3>
+    <div class="hook">⚽ <b>בכדורגל:</b> שחקן שקורא את המשחק רואה לאן הכדור הולך, לא רק איפה הוא עכשיו.</div>
+    <p><b>במבחן:</b> הרבה טעויות הן בגלל מילה אחת שפספסנו: "איזו מילה <u>לא</u> שייכת", "מה <u>ההפך</u>", "מה הכי <u>קרוב</u> במשמעותו". מסמנים בעיניים את המילה החשובה לפני שעונים.</p>
+    <span class="tag practice">שיטת הכנה מקובלת</span>
+  </div>
+
+  <div class="card">
+    <h3>3. ניהול זמן</h3>
+    <div class="hook">⚽ <b>בכדורגל:</b> שחקן שמחזיק את הכדור יותר מדי זמן מאבד את הקצב של כל הקבוצה. מסירה בזמן שומרת על המשחק זורם.</div>
+    <p><b>במבחן:</b> שאלה שלא הולכת — לא תוקעים את כל המבחן בגללה. אם ההנחיות מאפשרות לחזור לשאלות קודמות: עוברים הלאה וחוזרים אליה בסוף — אז נכון גם לענות קודם על השאלות שיודעים ולהשאיר את הקשות לסוף. ואם אי אפשר לחזור? מתקדמים בקצב נכון: בכל שאלה נותנים את התשובה הכי טובה באותו רגע, וממשיכים.</p>
+    <span class="tag practice">שיטת הכנה מקובלת</span> <span class="tag verify">לבדוק בזימון: האם מותר לחזור לשאלות</span>
+  </div>
+
+  <div class="card">
+    <h3>4. ניחוש מושכל</h3>
+    <div class="hook">⚽ <b>בכדורגל:</b> בעיטה חופשית בדקה האחרונה — לא מוותרים עליה. בועטים בחוכמה, לפינה שהשוער פחות מכסה.</div>
+    <p><b>במבחן:</b> לפני שמנחשים בודקים את ההנחיות הרשמיות שמקבלים עם הזימון — אם כתוב שם אם מורידים ניקוד על תשובה שגויה, זה מה שקובע. ואם לא כתוב? מבקשים מההורים לברר מול ארגני המבחן. אם <u>לא</u> מורידים: לא משאירים שאלה ריקה — פוסלים מה שאפשר ובוחרים את מה שנשמע הכי סביר. אם <u>כן</u> מורידים: הכללים הרשמיים קובעים מתי ניחוש משתלם, ולפעמים עדיף להשאיר ריק. בכל מקרה — לא מנחשים סתם.</p>
+    <span class="tag verify">תלוי בכללי המבחן — בדקו בזימון</span>
+  </div>
+
+  <div class="card">
+    <h3>5. רגיעה של 60 שניות</h3>
+    <div class="hook">⚽ <b>בכדורגל:</b> לפני פנדל, השחקנים הגדולים עוצרים רגע, נושמים, ורק אז בועטים.</div>
+    <p><b>במבחן:</b> לפני שמתחילים (וגם כשמרגישים לחץ או תקיעות): שאיפה עמוקה, נשיפה איטית, שלוש פעמים. זה מרגיע את הגוף ומחזיר ריכוז. מתאמנים על זה עכשיו, לפני כל אימון, כדי שביום המבחן זה יבוא לבד. ואם שאלה קשה מלבלבלת? זה קורה לכולם — עוברים הלאה. וגם אם הפעם זה לא ילך, אפשר לבקש מבחן חוזר בכיתות ז׳–ט׳.</p>
+    <span class="tag partial">כלי הרגעה — תוכניות ריכוז ארוכות מראות במחקר אפקט קטן אצל ילדים</span>
+  </div>
+
+  <div class="card">
+    <h3>6. שינה של אלופים</h3>
+    <div class="hook">⚽ <b>בכדורגל:</b> שחקנים מקצוענים שומרים על שינה כמו על אימון. בלילה לפני משחק לא רואים סרטים עד מאוחר.</div>
+    <p><b>למבחן:</b> ילדים בגילך צריכים בערך 9 שעות שינה. מחקרים מצאו קשר בין שינה מספקת וקבועה לבין ביצועים טובים יותר במבחנים. בשבוע שלפני המבחן: שעת שינה קבועה, בלי מסכים ממש לפני השינה, ובוקר של המבחן — ארוחת בוקר קלה ובקבוק מים.</p>
+    <span class="tag research">נתמך במחקר</span>
+  </div>
+
+</div>
+
+<h2>איך מתאמנים נכון</h2>
+<p class="sub">מה שמוכיח את עצמו במחקר, לא מה שמרגיש נכון.</p>
+<div class="check">
+  <ul>
+    <li><b>מתאמנים כמו שמשחקים.</b> סקירת מחקרים גדולה (Dunlosky ועמיתיו, 2013, על חומרי לימוד) מצאה שהדרך היעילה ביותר ללמוד היא דרך מבחני תרגול, בפרישה על פני ימים — לא דחיסה של הכל ליום אחד. במבחן כמו זה אין חומר לשנן, אז מה שהתרגול נותן הוא בדיוק מה שצריך: היכרות עם סוגי השאלות, מהירות וביטחון. כל אימון באתר הוא בדיוק זה. <span class="ok">נתמך היטב</span></li>
+    <li><b>קצת כל יום מנצח הרבה ביום אחד.</b> 20–30 דקות של אימון יומי עדיפות על שעות בלחץ לפני המבחן. <span class="ok">נתמך היטב</span></li>
+    <li><b>טעות היא חומר גלם.</b> אחרי אימון, עוברים על ההסברים לשאלות שטעינו בהן ומבינים למה. זה האימון הכי טוב שיש.</li>
+    <li><b>מערבבים עמדות — וגם מתאמנים בפרקים.</b> במבחן האמיתי יש חלקים נפרדים (מילולי, כמותי, צורני), לפעמים עם זמן נפרד לכל חלק. לכן: גם אימון לפי עמדה, גם אימון מעורבב (מצב "אוטומטי"), וגם משחק דמה מלא בזמן.</li>
+    <li><b>פעם בשבוע — יום משחק.</b> מבחן דמה מלא, בזמן, בשקט, בלי עזרים (אפשר גם במבחנים להדפסה שבאתר). כך יום המבחן האמיתי מרגיש מוכר.</li>
+  </ul>
+</div>
+
+<h2>מה בטוח ומה לא</h2>
+<p class="sub">המאמן לא ממציא. הנה החלוקה הכנה:</p>
+<div class="truth">
+  <h3><span class="ok">נתמך היטב במחקר</span></h3>
+  <ul><li>תרגול מבחנים (practice testing)</li><li>תרגול מרווח לאורך זמן (distributed practice)</li><li>שינה מספקת וקבועה</li></ul>
+  <h3><span class="mid">נתמך חלקית</span></h3>
+  <ul><li>תרגילי הרגעה ונשימה — מחקרים על תוכניות ריכוז ארוכות בבתי ספר מצאו אפקטים קטנים אצל ילדים ובני נוער; תרגיל נשימה של דקה עצמו לא נבדק ישירות. כלי הרגעה מקובל, לא קסם.</li></ul>
+  <h3><span class="com">שיטות הכנה מקובלות</span> (נוסו בשטח, לא נבדקו במחקר מבוקר)</h3>
+  <ul><li>פסילת תשובות, ניהול זמן, סימון שאלה וחזרה אליה</li></ul>
+  <h3><span class="chk">לבדוק בהנחיות הרשמיות (זימון / פורטל ההורים)</span></h3>
+  <ul><li>האם מורידים ניקוד על תשובה שגויה</li><li>האם מותר לחזור לשאלות קודמות</li><li>זמן המבחן, מה מותר להביא, מועד ומיקום מדויקים</li></ul>
+  <h3><span class="myth">אגדות — לא להאמין</span></h3>
+  <ul><li>"תמיד בוחרים ג'" — לא נכון.</li><li>"אסור לשנות תשובה שכבר בחרנו" — מיתוס. אם מגלים טעות קריאה או מבינים למה הבחירה לא נכונה, כדאי לתקן. אבל גם לא משנים סתם מפקפוק.</li><li>קמעות ופריטי מזל — נחמד, אבל לא משנים ציון.</li></ul>
+</div>
+
+<h2>יום המשחק — רשימת ציוד</h2>
+<p class="sub">מה עושים ביום המבחן עצמו.</p>
+<div class="check">
+  <ul>
+    <li>קוראים את הזימון מראש: מועד, מיקום, שעת הגעה, ומה מותר ומה אסור להביא.</li>
+    <li>מגיעים מוקדם. חיפוש חניה בלחץ הוא יריב מיותר.</li>
+    <li>ארוחת בוקר קלה ובקבוק מים. בלי ניסויים קולינריים בבוקר של משחק.</li>
+    <li>לא לומדים חומר חדש באותו בוקר. מקסימום — נשימות של 60 שניות.</li>
+    <li>חולה? <b>לא שולחים לבחינה ילד חולה.</b> לפי האתר הרשמי: מתקשרים למוקד ONE בטלפון 03-7545414 ומתאמים מועד חדש.</li>
+    <li>אחרי המבחן — חוגגים על המאמץ, לא על התוצאה. תוצאות מגיעות דרך פורטל ההורים.</li>
+  </ul>
+</div>
+
+<h2>סרטוני הטקטיקה</h2>
+<p class="sub">שלושה מהלכים, מוסברים על לוח הטקטיקה — קודם בכדורגל, ואז בדיוק אותו מהלך על שאלה מהמבחן.</p>
+<div class="videos">
+  <div class="vid"><h3>⚽ מהלך 1: פסילה</h3><video controls preload="metadata" src="clip1.mp4" style="width:100%;border-radius:12px"></video></div>
+  <div class="vid"><h3>⏱️ מהלך 2: ניהול זמן</h3><video controls preload="metadata" src="clip2.mp4" style="width:100%;border-radius:12px"></video></div>
+  <div class="vid"><h3>🎯 מהלך 3: ניחוש מושכל</h3><video controls preload="metadata" src="clip3.mp4" style="width:100%;border-radius:12px"></video></div>
+</div>
+
+<h2>להורים בלבד — התהליך הרשמי בקצרה</h2>
+<div class="parents">
+  <ul>
+    <li>המבחן לכיתות ו'–ט' הוא מבחן כשרים קוגניטיביים (מילולי, כמותי, צורני) במועד אחד, במרכזי בחינה — בניגוד לתהליך דו-השלבי ביסודי.</li>
+    <li>ההרשמה לשנת תשפ"ז: פנייה מקוונת בפורטל ההורים + תשלום (60 ₪), עד 30.11.2026 בחצות. מבחנים: ינואר 2027, מועדים יפורסמו. שיבוץ למסלול הקרוב למקום המגורים בלבד.</li>
+    <li>בקשות למבחן בתנאים מותאמים או בשפה מותאמת — גם כן דרך אותו עמוד, באותה התקופה.</li>
+    <li>אם הפעם לא יצליח: ניתן לבקש מבחן חוזר בכיתות ז׳–ט׳ דרך אותו עמוד בפורטל, לפי הכללים שם.</li>
+    <li>מקור רשמי ועדכני: עמוד משרד החינוך בפורטל ההורים (קישור למטה), שם מופיע גם מבחן לדוגמה רשמי עם תשובות — חומר תרגול מצוין וחינמי.</li>
+  </ul>
+  <p class="note">האתר הזה אינו מקור רשמי. כל מה שקשור למועדים, כללים ותוצאות — פורטל ההורים של משרד החינוך והזימון שמתקבל.</p>
+</div>
+
+<h2>מקורות</h2>
+<p class="sub">כל טענה בדף הזה נשענת על אחד מאלה (נבדקו ב-29.11.2026):</p>
+<div class="sources">
+  <ul>
+    <li><b>רשמי — משרד החינוך, פורטל ההורים:</b> מבחני קבלה לתוכניות ייחודיות למחוננים בכיתות ו'–ט' (תשפ"ז): <a href="https://parents.education.gov.il/gifted/sondary-education-frameworks/tests-for-f-j-grades/">parents.education.gov.il/gifted/sondary-education-frameworks/tests-for-f-j-grades</a></li>
+    <li><b>Dunlosky ועמיתיו (2013), Psychological Science in the Public Interest</b> — סקירת 10 טכניקות למידה; תרגול מבחנים ותרגול מרווח קיבלו את הדירוג הגבוה ביותר: <a href="https://journals.sagepub.com/doi/10.1177/1529100612453266">journals.sagepub.com/doi/10.1177/1529100612453266</a></li>
+    <li><b>Zenner ועמיתיו (2014)</b> — מטא-אנליזה של תוכניות מיינדפולנס בבתי ספר: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4075476/">pmc.ncbi.nlm.nih.gov/articles/PMC4075476</a></li>
+    <li><b>Dunning ועמיתיו (2019)</b> — מטא-אנליזה של מחקרי RCT על מיינדפולנס בילדים ובני נוער (אפקטים קטנים): <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6546608/">pmc.ncbi.nlm.nih.gov/articles/PMC6546608</a></li>
+    <li><b>שינה וביצועים במבחנים (2021), Journal of Sleep Research</b>: <a href="https://doi.org/10.1111/jsr.13422">doi.org/10.1111/jsr.13422</a></li>
+    <li><b>על כללי ניקוד וניחוש (מקורות מסחריים, לא רשמיים):</b> מכון נועם — <a href="https://www.machon-noam.co.il/">machon-noam.co.il</a>; הפרופסור הלא מפוזר — <a href="https://www.haprofessor.com/">haprofessor.com</a>. טענת "אין הורדת ניקוד על טעות" לא פורסמה בעמוד הרשמי — יש לוודא בזימון.</li>
+  </ul>
+</div>
+
+<div class="footer">נבנה בשביל אסף ⚽ שחק חכם, תתאמן בהנאה, ותיכנס למשחק מוכן.</div>
+
+</div>
+</body>
+</html>
